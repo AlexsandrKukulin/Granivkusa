@@ -1,0 +1,7 @@
+.numba_cache/
+__pycache__/
+*.pyc
+.DS_Store
+_pdf_pages/
+assets/products_raw/
+*.pdf

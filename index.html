@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Грани вкуса — каталог продукции оптом</title>
+    <meta
+      name="description"
+      content="Кондитерские изделия оптом для магазинов, кофеен и столовых. Каталог и заказ напрямую от производителя."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="logo" href="index.html">
+            <span class="logo-title">ГРАНИ ВКУСА</span>
+            <span class="logo-sub">кондитерская фирма</span>
+          </a>
+          <div class="header-actions">
+            <a class="icon-btn" href="cart.html" aria-label="Корзина">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 6h15l-1.5 9h-12z" />
+                <circle cx="9" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+                <path d="M6 6 5 3H2" />
+              </svg>
+              <span class="badge" data-cart-badge data-count="0"></span>
+            </a>
+            <button class="icon-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Меню">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="rep-line">Грани вкуса / <span data-rep-name></span></div>
+        <nav class="menu-panel" data-menu-panel>
+          <a href="account.html">Личный кабинет</a>
+          <a href="about.html">О нас</a>
+          <a href="favorites.html">Избранное</a>
+          <a href="cart.html">Корзина / заказ</a>
+          <a href="#contact">Связаться</a>
+          <p class="menu-note">
+            Телефон: <a data-contact-phone href="#">+7 (XXX) XXX-XX-XX</a><br />
+            Email: <a data-contact-email href="#">sales@example.com</a>
+          </p>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Кондитерские изделия оптом</h1>
+          <p class="hero-lead">Печенье, выпечка и пирожные от кондитерской фирмы «Грани вкуса».</p>
+          <div class="hero-cards">
+            <article class="hero-card">
+              <span class="hero-card__value" data-min-order-short>от 3 000 ₽</span>
+              <p class="hero-card__label">Минимальный заказ</p>
+            </article>
+            <article class="hero-card">
+              <span class="hero-card__value">Бесплатно</span>
+              <p class="hero-card__label">Доставка по регионам — условия уточняются</p>
+            </article>
+            <article class="hero-card">
+              <div class="hero-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 10h16v10H4zM8 10V7a4 4 0 0 1 8 0v3" />
+                </svg>
+              </div>
+              <h2 class="hero-card__title">Под ваш заказ</h2>
+              <p class="hero-card__text">Свежая продукция к каждой поставке.</p>
+            </article>
+            <article class="hero-card">
+              <div class="hero-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5" />
+                </svg>
+              </div>
+              <h2 class="hero-card__title">Возврат нереализованного</h2>
+              <p class="hero-card__text">Условия возврата — уточняются у менеджера.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="container" id="catalog">
+        <div class="toolbar">
+          <div class="toolbar-center">
+            <div class="search-wrap">
+              <input type="search" placeholder="Поиск" data-search aria-label="Поиск по каталогу" />
+            </div>
+            <div class="categories" data-categories></div>
+          </div>
+        </div>
+        <h2 class="section-title" data-catalog-title>Каталог</h2>
+        <div class="product-grid" data-product-grid></div>
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn-secondary" data-load-more>Загрузить ещё</button>
+        </div>
+      </section>
+
+      <section class="container" id="contact">
+        <div class="conditions">
+          <h2>Условия работы</h2>
+          <p>
+            Минимальный заказ — <span data-min-order-long>3 000 ₽</span>. Доставка и график поставок уточняются у менеджера. Контакты ниже —
+            временные заглушки, заменим на ваши.
+          </p>
+          <p>
+            Заказы после 18:00 обрабатываются на следующий день. Отправляя заявку, вы соглашаетесь с политикой
+            обработки персональных данных (текст политики добавим отдельно).
+          </p>
+          <div class="contact-row">
+            <a class="contact-pill" data-contact-phone href="#">+7 (XXX) XXX-XX-XX</a>
+            <a class="contact-pill" data-contact-email href="#">sales@example.com</a>
+            <a class="contact-pill" data-contact-telegram href="#">Telegram — позже</a>
+            <a class="contact-pill" data-contact-max href="#">MAX — позже</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p><strong>Грани вкуса</strong> — кондитерская фирма, оптовый каталог.</p>
+        <p>Москва и область · контакты будут обновлены</p>
+      </div>
+    </footer>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <a href="account.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Мои заказы
+      </a>
+      <a class="is-active" href="index.html#catalog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Каталог
+      </a>
+      <a href="favorites.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        Избранное
+      </a>
+      <a href="#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+        Связаться
+      </a>
+    </nav>
+
+    <script src="js/data.js"></script>
+    <script src="js/security.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

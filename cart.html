@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Корзина и заказ — Грани вкуса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="logo" href="index.html">
+            <span class="logo-title">ГРАНИ ВКУСА</span>
+            <span class="logo-sub">кондитерская фирма</span>
+          </a>
+          <div class="header-actions">
+            <a class="icon-btn" href="cart.html" aria-label="Корзина">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 6h15l-1.5 9h-12z" />
+                <circle cx="9" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+                <path d="M6 6 5 3H2" />
+              </svg>
+              <span class="badge" data-cart-badge data-count="0"></span>
+            </a>
+            <button class="icon-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Меню">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <nav class="menu-panel" data-menu-panel>
+          <a href="index.html">Каталог</a>
+          <a href="account.html">Личный кабинет</a>
+          <a href="about.html">О нас</a>
+          <a href="favorites.html">Избранное</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="page-hero">
+        <h1>Корзина</h1>
+        <p>Оформление заказа пока сохраняет заявку локально в браузере. Отправку в Telegram / на почту подключим позже.</p>
+      </div>
+
+      <div class="cart-layout">
+        <div>
+          <div class="cart-list" data-cart-list></div>
+        </div>
+        <div>
+          <div class="cart-summary" data-cart-summary style="margin-bottom: 16px"></div>
+          <form class="checkout" data-checkout-form>
+            <h2>Оформление заказа</h2>
+            <div class="form-grid">
+              <div class="field">
+                <label for="org">Наименование организации / ФИО</label>
+                <input id="org" name="org" required placeholder="ООО «Пример» / Иван Иванов" />
+              </div>
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+7 (___) ___-__-__" />
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" placeholder="email@example.com" />
+              </div>
+              <div class="field">
+                <label for="address">Адрес доставки</label>
+                <input id="address" name="address" required placeholder="Город, улица, дом" />
+              </div>
+              <div class="field">
+                <label for="returns">Возврат продукции</label>
+                <select id="returns" name="returns">
+                  <option value="discuss">Уточнить у менеджера</option>
+                  <option value="yes">Нужен возврат нереализованного</option>
+                  <option value="no">Без возврата</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="comment">Комментарий к заказу</label>
+                <textarea id="comment" name="comment" placeholder="Время доставки, пожелания…"></textarea>
+              </div>
+              <label class="check">
+                <input type="checkbox" name="remember" />
+                <span>Запомнить контакты в браузере для повторной покупки</span>
+              </label>
+              <button type="submit" class="btn btn-primary btn-block">Отправить заказ (заглушка)</button>
+              <p class="form-note">
+                Это демо: заказ не уходит на сервер. Реальную отправку (почта / Telegram / CRM) добавим отдельно.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Контакты-заглушки: <span data-contact-phone></span> · <span data-contact-email></span></p>
+      </div>
+    </footer>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <a href="account.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Мои заказы
+      </a>
+      <a href="index.html#catalog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Каталог
+      </a>
+      <a href="favorites.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        Избранное
+      </a>
+      <a href="index.html#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+        Связаться
+      </a>
+    </nav>
+
+    <script src="js/data.js"></script>
+    <script src="js/security.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

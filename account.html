@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Личный кабинет — Грани вкуса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="logo" href="index.html">
+            <span class="logo-title">ГРАНИ ВКУСА</span>
+            <span class="logo-sub">кондитерская фирма</span>
+          </a>
+          <div class="header-actions">
+            <a class="icon-btn" href="cart.html" aria-label="Корзина">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 6h15l-1.5 9h-12z" />
+                <circle cx="9" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+                <path d="M6 6 5 3H2" />
+              </svg>
+              <span class="badge" data-cart-badge data-count="0"></span>
+            </a>
+            <button class="icon-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Меню">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <nav class="menu-panel" data-menu-panel>
+          <a href="index.html">Каталог</a>
+          <a href="cart.html">Корзина</a>
+          <a href="about.html">О нас</a>
+          <a href="favorites.html">Избранное</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="page-hero">
+        <h1>Личный кабинет</h1>
+        <p>Раздел-заглушка. Позже решим: вход по телефону, пароль, или заказы без регистрации.</p>
+      </div>
+
+      <div class="stub-card">
+        <h2>Скоро здесь</h2>
+        <p>Каркас страницы уже есть. Когда определимся со схемой — подключим:</p>
+        <ul class="stub-list">
+          <li>вход / регистрация клиента;</li>
+          <li>история заказов на сервере;</li>
+          <li>повтор заказа в один клик;</li>
+          <li>сохранённые адреса доставки.</li>
+        </ul>
+        <p style="margin-top: 16px">
+          <a class="btn btn-secondary" href="index.html#catalog">Перейти в каталог</a>
+        </p>
+      </div>
+
+      <h2 class="section-title">Локальные заказы (демо)</h2>
+      <p class="form-note" style="margin-top: -8px; margin-bottom: 12px">
+        Пока заказы из формы корзины пишутся только в этот браузер — не путать с будущим настоящим ЛК.
+      </p>
+      <div data-local-orders></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Грани вкуса · личный кабинет в разработке</p>
+      </div>
+    </footer>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <a class="is-active" href="account.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Мои заказы
+      </a>
+      <a href="index.html#catalog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Каталог
+      </a>
+      <a href="favorites.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        Избранное
+      </a>
+      <a href="index.html#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+        Связаться
+      </a>
+    </nav>
+
+    <script src="js/data.js"></script>
+    <script src="js/security.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
